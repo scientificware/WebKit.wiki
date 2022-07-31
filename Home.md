@@ -71,7 +71,7 @@ Authentication required to use GitHub's API
 ```
 Provide github.com username and access token to create and update pull requests
 Username: scientificware
-Token: 
+Token:
 Store username and token in system keyring for https://api.github.com? ([Yes]/No): 
 Storing credentials...
 Setup succeeded!
