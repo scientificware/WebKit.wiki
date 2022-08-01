@@ -80,3 +80,7 @@ Setup succeeded!
 Ressources :
 - https://bugs.webkit.org/show_bug.cgi?id=195797
 - https://twitter.com/rniwa_dev/status/1364492315083952129
+
+- Recherche la branche de mon dépôt GitHub : `git branch -a`, elle est situé dans `fork/patch-1`.
+- Créer un suivi de cette branche en local : `git checkout -b patch-1 fork/patch-1`
+- Lancer le Pull Request : `git-webkit pr`
